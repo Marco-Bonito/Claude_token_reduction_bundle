@@ -1,0 +1,243 @@
+{
+ "generated": "2026-11-02T12:28:44Z",
+ "submissions": 1,
+ "skipped": [],
+ "config": {
+  "min_contributors": 3,
+  "min_tasks": 30,
+  "cap_per_contributor": 50,
+  "max_step": 1,
+  "rubric_min_tasks": 30,
+  "rubric_drift": 0.75,
+  "note": "Rules for community/aggregate.py, which tunes these defaults from shared feedback."
+ },
+ "defaults_version": 1,
+ "cells": [
+  {
+   "cell": "browse:2",
+   "route": "haiku/medium",
+   "tasks": 1.0,
+   "contributors": 1,
+   "first_pass": 1.0,
+   "solved": 1.0,
+   "median_win": "haiku/medium",
+   "avg_tokens": 263276,
+   "fail_types": {}
+  },
+  {
+   "cell": "code:2",
+   "route": "sonnet/low",
+   "tasks": 2.0,
+   "contributors": 1,
+   "first_pass": 0.5,
+   "solved": 1.0,
+   "median_win": "sonnet/low",
+   "avg_tokens": 83315,
+   "fail_types": {
+    "depth": 1.0
+   }
+  },
+  {
+   "cell": "code:3",
+   "route": "sonnet/low",
+   "tasks": 2.0,
+   "contributors": 1,
+   "first_pass": 1.0,
+   "solved": 1.0,
+   "median_win": "sonnet/low",
+   "avg_tokens": 123179,
+   "fail_types": {}
+  },
+  {
+   "cell": "code:4",
+   "route": "sonnet/high",
+   "tasks": 4.0,
+   "contributors": 1,
+   "first_pass": 1.0,
+   "solved": 1.0,
+   "median_win": "sonnet/high",
+   "avg_tokens": 133869,
+   "fail_types": {}
+  },
+  {
+   "cell": "docs:1",
+   "route": "haiku/medium",
+   "tasks": 2.0,
+   "contributors": 1,
+   "first_pass": 0.5,
+   "solved": 1.0,
+   "median_win": "haiku/medium",
+   "avg_tokens": 195331,
+   "fail_types": {
+    "depth": 1.0
+   }
+  },
+  {
+   "cell": "ops:2",
+   "route": "haiku/low",
+   "tasks": 1.0,
+   "contributors": 1,
+   "first_pass": 1.0,
+   "solved": 1.0,
+   "median_win": "haiku/low",
+   "avg_tokens": 152936,
+   "fail_types": {}
+  },
+  {
+   "cell": "ops:3",
+   "route": "haiku/medium",
+   "tasks": 1.0,
+   "contributors": 1,
+   "first_pass": 1.0,
+   "solved": 1.0,
+   "median_win": "haiku/medium",
+   "avg_tokens": 185881,
+   "fail_types": {}
+  }
+ ],
+ "proposals": [],
+ "rubric_components": [
+  {
+   "component": "C=0",
+   "avg_drift": 0.67,
+   "tasks": 3.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "C=1",
+   "avg_drift": 0.5,
+   "tasks": 8.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "C=2",
+   "avg_drift": 0.0,
+   "tasks": 2.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "R=0",
+   "avg_drift": 0.12,
+   "tasks": 8.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "R=1",
+   "avg_drift": 0.33,
+   "tasks": 3.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "R=2",
+   "avg_drift": 2.0,
+   "tasks": 2.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "S=0",
+   "avg_drift": 0.33,
+   "tasks": 3.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "S=1",
+   "avg_drift": 0.83,
+   "tasks": 6.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "S=2",
+   "avg_drift": 0.0,
+   "tasks": 4.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "V=0",
+   "avg_drift": 0.5,
+   "tasks": 2.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "V=1",
+   "avg_drift": 0.56,
+   "tasks": 9.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  },
+  {
+   "component": "V=2",
+   "avg_drift": 0.0,
+   "tasks": 2.0,
+   "contributors": 1,
+   "finding": "not enough data"
+  }
+ ],
+ "score_total_to_tier": [
+  {
+   "total": 1,
+   "tier": 1,
+   "avg_drift": 0.5,
+   "tasks": 2.0,
+   "contributors": 1,
+   "suggested_tier": 1
+  },
+  {
+   "total": 2,
+   "tier": 2,
+   "avg_drift": 0.33,
+   "tasks": 3.0,
+   "contributors": 1,
+   "suggested_tier": 2
+  },
+  {
+   "total": 3,
+   "tier": 2,
+   "avg_drift": 0.0,
+   "tasks": 1.0,
+   "contributors": 1,
+   "suggested_tier": 2
+  },
+  {
+   "total": 4,
+   "tier": 3,
+   "avg_drift": 0.0,
+   "tasks": 3.0,
+   "contributors": 1,
+   "suggested_tier": 3
+  },
+  {
+   "total": 5,
+   "tier": 3,
+   "avg_drift": 2.0,
+   "tasks": 2.0,
+   "contributors": 1,
+   "suggested_tier": 3
+  },
+  {
+   "total": 6,
+   "tier": 4,
+   "avg_drift": 0.0,
+   "tasks": 1.0,
+   "contributors": 1,
+   "suggested_tier": 4
+  },
+  {
+   "total": 7,
+   "tier": 4,
+   "avg_drift": 0.0,
+   "tasks": 1.0,
+   "contributors": 1,
+   "suggested_tier": 4
+  }
+ ]
+}
