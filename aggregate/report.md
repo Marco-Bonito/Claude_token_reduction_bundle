@@ -1,4 +1,4 @@
-# Community routing report — 2026-12-21T11:52:32Z
+# Community routing report — 2026-12-28T13:12:38Z
 
 Submissions: 1 · skipped: 0 · rules: ≥3 contributors, ≥30 weighted tasks, max 50 tasks per contributor per cell
 
